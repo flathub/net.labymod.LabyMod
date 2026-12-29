@@ -28,9 +28,9 @@ modules:
     sources:
       - type: extra-data
         filename: laby.deb
-        url: https://releases.r2.labymod.net/launcher/stable/linux/x64/labymodlauncher_3.2.5_amd64.deb
-        sha256: efcfc1ba423bfbfc87371ae3bcbeaf24baba9cab16b2daef92db34c843e295ab
-        size: 101093288
+        url: https://releases.r2.labymod.net/launcher/stable/linux/x64/labymodlauncher_3.2.6_amd64.deb
+        sha256: 058b0e519f2ab8d959d626af628212fe94882b75dbf0e782216eb67d4c9e8630
+        size: 101158728
       - type: file
         path: net.labymod.LabyMod.metainfo.xml
       - type: file
